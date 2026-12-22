@@ -4,7 +4,7 @@
   <div style="background: rgba(255,215,0,0.1); padding: 20px; border-radius: 10px; border-left: 4px solid #FFD700; margin: 20px 0;">
     <p>My name is <b>Abed</b>, and I have nickname <span style="color: yellow; font-weight: bold;">Soluxandor</span>.</p>
     <p><em>Sol</em> = Solar or Sun | <em>Lux</em> = Light | <em>Andor</em> = Ruler</p>
-    <p>So <span style="color: #FFD700; font-weight: bold;">Soluxandor</span> means <strong>Ruler of Sunlight</strong> <br> (That's not soap brand LOL) 😆</p>
+    <p>So <span style="color: #FFD700; font-weight: bold;">Soluxandor</span> means <strong>Ruler of Sunlight</strong>
     <p>I hope I can learn many things on GitHub, and I love to discuss about anything.</p>
     <p>So feel free to <strong>open up</strong>, bro! Maybe I can help you like you helped me <span style="font-size: 18px;">😊</span></p>
   </div>
