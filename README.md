@@ -1,4 +1,4 @@
-<h1 align="center">Hello Earth People!</h1>
+<h1 align="center">Hello Everyone!</h1>
 
  <!-- Introduction Card -->
   <div style="background: rgba(255,215,0,0.1); padding: 20px; border-radius: 10px; border-left: 4px solid #FFD700; margin: 20px 0;">
